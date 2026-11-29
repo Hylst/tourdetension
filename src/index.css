@@ -16,7 +16,7 @@ body {
 }
 
 canvas {
-  touch-action: none;
+  touch-action: pinch-zoom;
   display: block;
 }
 
