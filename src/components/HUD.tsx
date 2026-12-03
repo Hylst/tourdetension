@@ -214,6 +214,9 @@ export default function HUD(props: HUDProps) {
 
       {/* bouton son */}
       <button
+        type="button"
+        aria-label={soundOn ? "Couper le son" : "Activer le son"}
+        aria-pressed={soundOn}
         onClick={onToggleSound}
         className="pointer-events-auto absolute right-4 top-4 z-20 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white/70 backdrop-blur-md transition hover:bg-white/10"
         title="Activer / désactiver le son"
